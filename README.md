@@ -139,3 +139,19 @@ Run [Cluster_Visualization.ipynb](./Cluster_Visualization.ipynb) to visualize th
 > **总行驶距离: 3064.62**
 
 ![Q3 multi depots route map](./result/Q3_multi_route.png)
+
+## MULTI-OBJECTIVE OPTIMIZATION PROBLEM
+
+This problem requires incorporating **customer efficiency** into the optimization: **maximize total delivery efficiency** while **minimizing total travel distance**.
+
+Since the two objectives are opposed, **weight balancing** is needed to obtain the optimal solution.
+
+### Weighted
+
+The **weighted method** applies weights **w** and **1−w** to the **total distance** and **total efficiency**, respectively, and then sums them to form a single objective function for optimization.
+
+Here, **w = 0.5** is chosen to **balance** the two objectives equally.
+
+For detailed implementation and code, please refer to [Question4_Weighted.ipynb](./Question4_Weighted.ipynb)
+
+
