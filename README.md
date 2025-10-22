@@ -17,13 +17,13 @@ Please refer to [Visualization.ipynb](./Visualization.ipynb) for the visualizati
 ### Single Depot Result
 
 > **路线汇总**  
-> Route 1 节点数: 23, 载重: 197.0  
-> Route 2 节点数: 17, 载重: 196.0  
-> Route 3 节点数: 17, 载重: 199.0  
-> Route 4 节点数: 19, 载重: 197.0  
-> Route 5 节点数: 16, 载重: 195.0  
-> Route 6 节点数: 8, 载重: 127.0  
->  
+> Route 1 (from Depot 0) | 客户数: 23 | 载重: 197.0 / 200  
+> Route 2 (from Depot 0) | 客户数: 17 | 载重: 196.0 / 200  
+> Route 3 (from Depot 0) | 客户数: 17 | 载重: 199.0 / 200  
+> Route 4 (from Depot 0) | 客户数: 19 | 载重: 197.0 / 200  
+> Route 5 (from Depot 0) | 客户数: 16 | 载重: 195.0 / 200  
+> Route 6 (from Depot 0) | 客户数:  8 | 载重: 127.0 / 200   
+>    
 > **总行驶距离:** 1230.28
 
 ![Q1 single depot route map](./result/Q1_single_route.png)
@@ -31,13 +31,13 @@ Please refer to [Visualization.ipynb](./Visualization.ipynb) for the visualizati
 ### Multiple Depots Result
 
 > **路线汇总**  
-> Route 1 节点数: 14, 载重: 186.0  
-> Route 2 节点数: 16, 载重: 200.0   
-> Route 3 节点数: 17, 载重: 193.0   
-> Route 4 节点数: 17, 载重: 198.0   
-> Route 5 节点数: 21, 载重: 194.0   
-> Route 6 节点数: 15, 载重: 140.0   
->
+> Route 1 (from Depot 0) | 客户数: 14 | 载重: 186.0 / 200  
+> Route 2 (from Depot 3) | 客户数: 16 | 载重: 200.0 / 200  
+> Route 3 (from Depot 4) | 客户数: 17 | 载重: 193.0 / 200  
+> Route 4 (from Depot 2) | 客户数: 17 | 载重: 198.0 / 200  
+> Route 5 (from Depot 1) | 客户数: 21 | 载重: 194.0 / 200  
+> Route 6 (from Depot 1) | 客户数: 15 | 载重: 140.0 / 200   
+>  
 > **总行驶距离: 907.45**
 
 ![Q1 multiple depots route map](./result/Q1_multi_route.png)
@@ -57,28 +57,28 @@ The corresponding codes (with detailed comments) can be found in [Question2.ipyn
 ### Single Depot Result
 
 > **路线汇总**  
-> Route 1 节点数: 20, 载重: 185.0  
-> Route 2 节点数: 17, 载重: 186.0  
-> Route 3 节点数: 13, 载重: 184.0  
-> Route 4 节点数: 15, 载重: 185.0  
-> Route 5 节点数: 18, 载重: 185.0  
-> Route 6 节点数: 17, 载重: 186.0  
->
-> **总行驶距离: 1922.58**
+> Route 1 (from Depot 0) | 客户数: 20 | 载重: 185.0 / 200  
+> Route 2 (from Depot 0) | 客户数: 17 | 载重: 186.0 / 200   
+> Route 3 (from Depot 0) | 客户数: 13 | 载重: 184.0 / 200  
+> Route 4 (from Depot 0) | 客户数: 15 | 载重: 185.0 / 200  
+> Route 5 (from Depot 0) | 客户数: 18 | 载重: 185.0 / 200  
+> Route 6 (from Depot 0) | 客户数: 17 | 载重: 186.0 / 200   
+>  
+> **总行驶距离: 1922.58**  
 
 ![Q2 single depot route map](./result/Q2_single_route.png)
 
 ### Multiple Depot Result
 
 > **路线汇总**  
-> Route 1 节点数: 20, 载重: 185.0  
-> Route 2 节点数: 16, 载重: 186.0  
-> Route 3 节点数: 13, 载重: 184.0  
-> Route 4 节点数: 17, 载重: 184.0  
-> Route 5 节点数: 16, 载重: 185.0   
-> Route 6 节点数: 18, 载重: 187.0    
->  
-> **总行驶距离: 1416.45**  
+> Route 1 (from Depot 0) | 客户数: 20 | 载重: 185.0 / 200  
+> Route 2 (from Depot 1) | 客户数: 16 | 载重: 186.0 / 200  
+> Route 3 (from Depot 4) | 客户数: 13 | 载重: 184.0 / 200  
+> Route 4 (from Depot 1) | 客户数: 17 | 载重: 184.0 / 200  
+> Route 5 (from Depot 0) | 客户数: 16 | 载重: 185.0 / 200  
+> Route 6 (from Depot 3) | 客户数: 18 | 载重: 187.0 / 200      
+>    
+> **总行驶距离: 1416.45**    
 
 ![Q2 multiple depot route map](./result/Q2_multi_route.png)
 
@@ -103,19 +103,19 @@ Run [Cluster_Visualization.ipynb](./Cluster_Visualization.ipynb) to visualize th
 ### Single Depot Result
 
 > **路线汇总**  
-> Route 1 节点数: 19, 载重: 195.0  
-> Route 2 节点数: 15, 载重: 186.0  
-> Route 3 节点数: 17, 载重: 185.0  
-> Route 4 节点数: 15, 载重: 193.0  
-> Route 5 节点数: 17, 载重: 197.0  
-> Route 6 节点数: 20, 载重: 195.0  
-> Route 7 节点数: 16, 载重: 190.0  
-> Route 8 节点数: 15, 载重: 193.0  
-> Route 9 节点数: 20, 载重: 198.0  
-> Route 10 节点数: 18, 载重: 199.0  
-> Route 11 节点数: 20, 载重: 200.0  
-> Route 12 节点数: 8, 载重: 91.0  
->    
+> Route 1 (from Depot 0) | 客户数: 19 | 载重: 195.0 / 200  
+> Route 2 (from Depot 0) | 客户数: 15 | 载重: 186.0 / 200  
+> Route 3 (from Depot 0) | 客户数: 17 | 载重: 185.0 / 200  
+> Route 4 (from Depot 0) | 客户数: 15 | 载重: 193.0 / 200  
+> Route 5 (from Depot 0) | 客户数: 17 | 载重: 197.0 / 200  
+> Route 6 (from Depot 0) | 客户数: 20 | 载重: 195.0 / 200  
+> Route 7 (from Depot 0) | 客户数: 16 | 载重: 190.0 / 200  
+> Route 8 (from Depot 0) | 客户数: 15 | 载重: 193.0 / 200  
+> Route 9 (from Depot 0) | 客户数: 20 | 载重: 198.0 / 200  
+> Route 10 (from Depot 0) | 客户数: 18 | 载重: 199.0 / 200  
+> Route 11 (from Depot 0) | 客户数: 20 | 载重: 200.0 / 200  
+> Route 12 (from Depot 0) | 客户数:  8 | 载重: 91.0  / 200     
+>        
 > **总行驶距离: 4180.45**  
 
 ![Q3 single depot route map](./result/Q3_single_route.png)
@@ -123,19 +123,19 @@ Run [Cluster_Visualization.ipynb](./Cluster_Visualization.ipynb) to visualize th
 ### Multiple Depot Result
 
 > **路线汇总**  
-> Route 1 节点数: 18, 载重: 194.0  
-> Route 2 节点数: 15, 载重: 195.0  
-> Route 3 节点数: 16, 载重: 196.0  
-> Route 4 节点数: 20, 载重: 184.0  
-> Route 5 节点数: 15, 载重: 197.0  
-> Route 6 节点数: 18, 载重: 200.0  
-> Route 7 节点数: 19, 载重: 191.0  
-> Route 8 节点数: 16, 载重: 198.0  
-> Route 9 节点数: 16, 载重: 193.0  
-> Route 10 节点数: 18, 载重: 192.0  
-> Route 11 节点数: 18, 载重: 193.0  
-> Route 12 节点数: 11, 载重: 89.0  
->   
+> Route 1 (from Depot 0) | 客户数: 18 | 载重: 194.0 / 200  
+> Route 2 (from Depot 2) | 客户数: 15 | 载重: 195.0 / 200  
+> Route 3 (from Depot 3) | 客户数: 16 | 载重: 196.0 / 200  
+> Route 4 (from Depot 4) | 客户数: 20 | 载重: 184.0 / 200  
+> Route 5 (from Depot 4) | 客户数: 15 | 载重: 197.0 / 200  
+> Route 6 (from Depot 3) | 客户数: 18 | 载重: 200.0 / 200  
+> Route 7 (from Depot 3) | 客户数: 19 | 载重: 191.0 / 200  
+> Route 8 (from Depot 4) | 客户数: 16 | 载重: 198.0 / 200  
+> Route 9 (from Depot 4) | 客户数: 16 | 载重: 193.0 / 200  
+> Route 10 (from Depot 4) | 客户数: 18 | 载重: 192.0 / 200  
+> Route 11 (from Depot 1) | 客户数: 18 | 载重: 193.0 / 200  
+> Route 12 (from Depot 2) | 客户数: 11 | 载重: 89.0  / 200    
+>     
 > **总行驶距离: 3064.62**
 
 ![Q3 multi depots route map](./result/Q3_multi_route.png)
@@ -154,4 +154,55 @@ Here, **w = 0.5** is chosen to **balance** the two objectives equally.
 
 For detailed implementation and code, please refer to [Question4_Weighted.ipynb](./Question4_Weighted.ipynb)
 
+> **路线汇总**  
+> Route 1 (from Depot 0) | 客户数: 16 | 载重: 189.0 / 200  
+> Route 2 (from Depot 0) | 客户数: 18 | 载重: 183.0 / 200  
+> Route 3 (from Depot 4) | 客户数: 21 | 载重: 195.0 / 200  
+> Route 4 (from Depot 2) | 客户数: 16 | 载重: 189.0 / 200  
+> Route 5 (from Depot 3) | 客户数: 16 | 载重: 195.0 / 200  
+> Route 6 (from Depot 4) | 客户数: 13 | 载重: 160.0 / 200  
+>  
+> **总行驶距离: 1363.69**  
+> **总配送效率：4434.24**  
 
+![Q4 weighted route map](./result/Q4_weighted_route.png)
+
+### Pareto
+
+In the **Pareto algorithm**, each solution is assigned a **rank** based on the concept of **dominance**; solutions with the same rank are then ordered by **crowding distance**.
+
+Unlike standard GA iterations, Pareto-based evolution does **not** generate the next population purely by fitness. Instead, it selects the required number of top solutions for the next iteration **according to rank and crowding distance**.
+
+In the end, the **rank-1** set will include (at least) the two extreme solutions: the one with the **lowest total travel distance** and the one with the **highest total delivery efficiency**. The **final best solution** is chosen **between these two** based on **crowding distance**.
+
+For detailed implementation and code, please refer to [Question4_Pareto.ipynb](./Question4_Pareto.ipynb)
+
+> **路线汇总**  
+> Route 1 (from Depot 0) | 客户数: 16 | 载重: 193.0 / 200  
+> Route 2 (from Depot 3) | 客户数: 15 | 载重: 188.0 / 200  
+> Route 3 (from Depot 2) | 客户数: 17 | 载重: 192.0 / 200  
+> Route 4 (from Depot 4) | 客户数: 17 | 载重: 191.0 / 200  
+> Route 5 (from Depot 1) | 客户数: 17 | 载重: 186.0 / 200  
+> Route 6 (from Depot 2) | 客户数: 18 | 载重: 161.0 / 200  
+>  
+> **总行驶距离: 924.54**  
+> **总配送效率：6188.71**
+
+![Q4 pareto route map](./result/Q4_pareto_route.png)
+
+## PICKUP AND DELIVERY PROBLEM
+
+In this problem, the demand of some randomly selected customers changes from **delivery** to **pickup**, causing the vehicle’s load to **increase during the route**.
+
+Therefore, before each departure from the depot, the vehicle **pre-scans the upcoming customer demands** and **dynamically sets its initial load** accordingly.
+
+For detailed implementation and code, please refer to [Question5_CreateData.ipynb](./Question5_CreateData.ipynb) and [Question5_Multi.ipynb](./Question5_Multi.ipynb).
+
+> **路线汇总**  
+> Route 1 (from Depot 0) | 客户数: 12 | 载重: 54.0  / 200  
+> Route 2 (from Depot 2) | 客户数: 52 | 载重: 188.0 / 200  
+> Route 3 (from Depot 4) | 客户数: 36 | 载重: 177.0 / 200  
+>  
+> **总行驶距离: 865.15**  
+
+![Q5 multi depot route map](./result//Q5_route.png)
