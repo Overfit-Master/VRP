@@ -78,9 +78,24 @@ The corresponding codes (with detailed comments) can be found in [Question2.ipyn
 > Route 5 (from Depot 0) | 客户数: 16 | 载重: 185.0 / 200  
 > Route 6 (from Depot 3) | 客户数: 18 | 载重: 187.0 / 200      
 >    
-> **总行驶距离: 1416.45**    
+> **总行驶距离: 1416.45**      
+> **Simulation times:100000 | Avaliable rate:65.44%**
 
 ![Q2 multiple depot route map](./result/Q2_multi_route.png)
+
+> **路线汇总**  
+> Route 1 (from Depot 0) | 客户数: 17 | 载重: 178.0 / 200  
+> Route 2 (from Depot 0) | 客户数: 19 | 载重: 179.0 / 200  
+> Route 3 (from Depot 2) | 客户数: 15 | 载重: 181.0 / 200  
+> Route 4 (from Depot 2) | 客户数: 19 | 载重: 178.0 / 200  
+> Route 5 (from Depot 3) | 客户数: 14 | 载重: 178.0 / 200  
+> Route 6 (from Depot 4) | 客户数: 13 | 载重: 179.0 / 200  
+> Route 7 (from Depot 1) | 客户数:  3 | 载重: 38.0  / 200  
+>    
+> **总行驶距离: 1459.47**  
+> **Simulation times:100000 | Avaliable rate:90.75%**
+
+![Q2 multiple depot route map](./result/Q2_multi_long.png)
 
 ##  LARGE-SCALE OPTIMIZATION PROBLEM
 
