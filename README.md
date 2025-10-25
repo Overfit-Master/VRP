@@ -4,6 +4,13 @@ This project is Assignment 1 of PolyU COMP5511. For detailed information, please
 
 It consists of five questions, which will be introduced sequentially in the following sections. All problems are solved using a **Genetic Algorithm (GA)**, and all GA operators are **manually implemented** without using external libraries such as **DEAP** or others.
 
+## Environment Setting
+
+Creating conda virtual environment with [environment.yaml](./environment.yaml) by following command:
+
+```shell
+conda create -f environment.yaml
+```
 
 ## CLASSICAL VRP
 
@@ -57,16 +64,32 @@ The corresponding codes (with detailed comments) can be found in [Question2.ipyn
 ### Single Depot Result
 
 > **路线汇总**  
-> Route 1 (from Depot 0) | 客户数: 20 | 载重: 185.0 / 200  
-> Route 2 (from Depot 0) | 客户数: 17 | 载重: 186.0 / 200   
+> Route 1 (from Depot 0) | 客户数: 20 | 载重: 185.0 / 200    
+> Route 2 (from Depot 0) | 客户数: 17 | 载重: 186.0 / 200     
 > Route 3 (from Depot 0) | 客户数: 13 | 载重: 184.0 / 200  
 > Route 4 (from Depot 0) | 客户数: 15 | 载重: 185.0 / 200  
 > Route 5 (from Depot 0) | 客户数: 18 | 载重: 185.0 / 200  
 > Route 6 (from Depot 0) | 客户数: 17 | 载重: 186.0 / 200   
 >  
-> **总行驶距离: 1922.58**  
+> **总行驶距离: 1922.58**    
+> **Simulation times:100000 | Avaliable rate:65.90%**    
 
 ![Q2 single depot route map](./result/Q2_single_route.png)
+
+> **路线汇总**  
+> Route 1 (from Depot 0) | 客户数: 23 | 载重: 182.0 / 200  
+> Route 2 (from Depot 0) | 客户数: 15 | 载重: 181.0 / 200   
+> Route 3 (from Depot 0) | 客户数: 16 | 载重: 179.0 / 200  
+> Route 4 (from Depot 0) | 客户数: 13 | 载重: 181.0 / 200  
+> Route 5 (from Depot 0) | 客户数: 18 | 载重: 182.0 / 200  
+> Route 6 (from Depot 0) | 客户数: 12 | 载重: 177.0 / 200     
+> Route 7 (from Depot 0) | 客户数: 03 | 载重: 30.0  / 200    
+>  
+> **总行驶距离: 2226.34**
+> **Simulation times:100000 | Avaliable rate:87.12%**  
+
+![Q2 single depot route map](./result/Q2_single_long.png)
+
 
 ### Multiple Depot Result
 
