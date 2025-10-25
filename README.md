@@ -165,20 +165,20 @@ Since the two objectives are opposed, **weight balancing** is needed to obtain t
 
 The **weighted method** applies weights **w** and **1−w** to the **total distance** and **total efficiency**, respectively, and then sums them to form a single objective function for optimization.
 
-Here, **w = 0.5** is chosen to **balance** the two objectives equally.
+Here, **w = 1** is chosen to get the highest performace between distance and efficiency
 
 For detailed implementation and code, please refer to [Question4_Weighted.ipynb](./Question4_Weighted.ipynb)
 
 > **路线汇总**  
-> Route 1 (from Depot 0) | 客户数: 16 | 载重: 189.0 / 200  
-> Route 2 (from Depot 0) | 客户数: 18 | 载重: 183.0 / 200  
-> Route 3 (from Depot 4) | 客户数: 21 | 载重: 195.0 / 200  
-> Route 4 (from Depot 2) | 客户数: 16 | 载重: 189.0 / 200  
-> Route 5 (from Depot 3) | 客户数: 16 | 载重: 195.0 / 200  
-> Route 6 (from Depot 4) | 客户数: 13 | 载重: 160.0 / 200  
+> Route 1 (from Depot 0) | 客户数: 14 | 载重: 186.0 / 200  
+> Route 2 (from Depot 3) | 客户数: 16 | 载重: 200.0 / 200  
+> Route 3 (from Depot 4) | 客户数: 17 | 载重: 193.0 / 200  
+> Route 4 (from Depot 2) | 客户数: 17 | 载重: 198.0 / 200  
+> Route 5 (from Depot 1) | 客户数: 21 | 载重: 194.0 / 200  
+> Route 6 (from Depot 1) | 客户数: 15 | 载重: 140.0 / 200  
 >  
-> **总行驶距离: 1363.69**  
-> **总配送效率：4434.24**  
+> **总行驶距离: 907.45**  
+> **总配送效率：5747.31**  
 
 ![Q4 weighted route map](./result/Q4_weighted_route.png)
 
